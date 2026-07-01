@@ -12,6 +12,7 @@ O objetivo deste projeto é servir fontes usadas pelos sites da Brasoftec sem de
 
 | Fonte | CSS |
 | --- | --- |
+| Brasoftec-Sans | `https://fonts.brasoftec.com.br/fonts/brasoftec-sans/brasoftec-sans.css` |
 | Instrument Sans | `https://fonts.brasoftec.com.br/fonts/instrument-sans/instrument-sans.css` |
 | Pliant | `https://fonts.brasoftec.com.br/fonts/pliant/pliant.css` |
 | Oswald | `https://fonts.brasoftec.com.br/fonts/oswald/oswald.css` |
@@ -31,6 +32,18 @@ Depois use a familia normalmente no CSS:
 ```css
 body {
   font-family: "Pliant", system-ui, sans-serif;
+}
+```
+
+Para Brasoftec-Sans:
+
+```html
+<link rel="stylesheet" href="https://fonts.brasoftec.com.br/fonts/brasoftec-sans/brasoftec-sans.css" />
+```
+
+```css
+body {
+  font-family: "Brasoftec-Sans", system-ui, sans-serif;
 }
 ```
 
@@ -60,6 +73,7 @@ font-src 'self' https://fonts.brasoftec.com.br data:;
 ```text
 brasoftec-fonts/
 ├── fonts/
+│   ├── brasoftec-sans/
 │   ├── instrument-sans/
 │   ├── inter/
 │   ├── oswald/

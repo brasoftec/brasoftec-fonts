@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'Brasoftec-Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(./Brasoftec-Sans-Light.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Brasoftec-Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./Brasoftec-Sans-Regular.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Brasoftec-Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./Brasoftec-Sans-Medium.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Brasoftec-Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./Brasoftec-Sans-Bold.woff2) format('woff2');
+}
