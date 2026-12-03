@@ -17,6 +17,7 @@ O objetivo deste projeto é servir fontes usadas pelos sites da Brasoftec sem de
 | Pliant | `https://fonts.brasoftec.com.br/fonts/pliant/pliant.css` |
 | Oswald | `https://fonts.brasoftec.com.br/fonts/oswald/oswald.css` |
 | Rubik | `https://fonts.brasoftec.com.br/fonts/rubik/rubik.css` |
+| DM Sans | `https://fonts.brasoftec.com.br/fonts/dm-sans/dm-sans.css` |
 | Inter | `https://fonts.brasoftec.com.br/fonts/inter/inter.css` |
 
 ## Como Usar
@@ -59,6 +60,8 @@ body {
 }
 ```
 
+A DM Sans é variável (pesos 100 a 1000). O arquivo latino inclui os acentos do português. A licença OFL acompanha o WOFF2 em `fonts/dm-sans/`. O Amor que Volta carrega esse WOFF2 diretamente pelo CDN.
+
 ## Content Security Policy
 
 Se o site usa CSP, libere o dominio do CDN em `style-src` e `font-src`:
@@ -75,6 +78,7 @@ brasoftec-fonts/
 ├── fonts/
 │   ├── brasoftec-sans/
 │   ├── instrument-sans/
+│   ├── dm-sans/
 │   ├── inter/
 │   ├── oswald/
 │   ├── pliant/
